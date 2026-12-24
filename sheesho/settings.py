@@ -124,6 +124,12 @@ DATABASES = {
     }
 }
 
+database = DATABASES['default']
+if database.get('HOST', '').endswith('.pooler.supabase.com'):
+    database.setdefault('OPTIONS', {}).update(
+        sslmode='verify-full', sslrootcert=str(BASE_DIR / 'sheesho' / 'supabase-ca.crt'),
+    )
+
 
 
 
