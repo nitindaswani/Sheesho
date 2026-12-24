@@ -1,4 +1,4 @@
-from pyexpat.errors import messages
+from django.contrib import messages
 from django.shortcuts import render,redirect
 
 from register.models import users
@@ -48,8 +48,9 @@ def place_orders(request,pro_name,pro_id):
 
 
 def user_orders(request,user_id,name):
-    if not request.session.get("user_id"):
+    active_user_id = request.session.get("user_id")
+    if not active_user_id:
         return redirect(f"/login/?next={request.path}")
     
-    context={"orders":orders.objects.filter(name=name),"loggedin": bool(request.session.get("user_id"))}
+    context = {"orders": orders.objects.filter(user_id=active_user_id), "loggedin": True}
     return render(request,'user_orders.html',context)
