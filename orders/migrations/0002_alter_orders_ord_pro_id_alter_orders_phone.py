@@ -4,6 +4,32 @@ import django.core.validators
 from django.db import migrations, models
 
 
+class AlterEmptyProductReference(migrations.AlterField):
+    def database_forwards(self, app_label, schema_editor, from_state, to_state):
+        if schema_editor.connection.vendor != 'postgresql':
+            return super().database_forwards(app_label, schema_editor, from_state, to_state)
+
+        model = to_state.apps.get_model(app_label, self.model_name)
+        if not self.allow_migrate_model(schema_editor.connection.alias, model):
+            return
+        if model.objects.using(schema_editor.connection.alias).exclude(ord_pro_id=None).exists():
+            raise RuntimeError('Map legacy integer order product references before migrating to UUIDs.')
+        table = schema_editor.quote_name(model._meta.db_table)
+        schema_editor.execute(f'ALTER TABLE {table} ALTER COLUMN ord_pro_id TYPE uuid USING NULL::uuid')
+
+    def database_backwards(self, app_label, schema_editor, from_state, to_state):
+        if schema_editor.connection.vendor != 'postgresql':
+            return super().database_backwards(app_label, schema_editor, from_state, to_state)
+
+        model = to_state.apps.get_model(app_label, self.model_name)
+        if not self.allow_migrate_model(schema_editor.connection.alias, model):
+            return
+        if model.objects.using(schema_editor.connection.alias).exclude(ord_pro_id=None).exists():
+            raise RuntimeError('Map UUID order product references before rolling back to integers.')
+        table = schema_editor.quote_name(model._meta.db_table)
+        schema_editor.execute(f'ALTER TABLE {table} ALTER COLUMN ord_pro_id TYPE integer USING NULL::integer')
+
+
 class Migration(migrations.Migration):
 
     dependencies = [
@@ -11,7 +37,7 @@ class Migration(migrations.Migration):
     ]
 
     operations = [
-        migrations.AlterField(
+        AlterEmptyProductReference(
             model_name='orders',
             name='ord_pro_id',
             field=models.UUIDField(null=True),
