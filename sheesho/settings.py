@@ -13,6 +13,8 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 from pathlib import Path
 import os
 from dotenv import load_dotenv
+import dj_database_url
+from django.core.exceptions import ImproperlyConfigured
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -34,7 +36,12 @@ DEBUG = False
 # DEBUG = True
 
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'sheesho.nitindaswani.is-a.dev']
+CSRF_TRUSTED_ORIGINS = ['https://sheesho.nitindaswani.is-a.dev']
+for hostname in (os.getenv('VERCEL_URL'), os.getenv('VERCEL_PROJECT_PRODUCTION_URL')):
+    if hostname and hostname not in ALLOWED_HOSTS:
+        ALLOWED_HOSTS.append(hostname)
+        CSRF_TRUSTED_ORIGINS.append(f'https://{hostname}')
 
 
 
@@ -106,9 +113,12 @@ WSGI_APPLICATION = 'sheesho.wsgi.application'
 #     }
 # }
 
-# Backup SQLite configuration (commented out)
+database_url = os.getenv('DATABASE_URL')
+if os.getenv('VERCEL') == '1' and not database_url:
+    raise ImproperlyConfigured('Set DATABASE_URL for the Vercel deployment.')
+
 DATABASES = {
-    'default': {
+    'default': dj_database_url.parse(database_url, conn_max_age=0) if database_url else {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
     }

@@ -1,0 +1,314 @@
+[
+  {
+    "model": "products.products",
+    "pk": 2,
+    "fields": {
+      "pro_id": "e6854acb-e3b5-48f6-a7d3-32c830ea0041",
+      "pro_name": "Cotton T-Shirt",
+      "pro_desc": "Premium cotton t-shirt for everyday comfort",
+      "pro_price": 999.0,
+      "pro_category": "fashion",
+      "pro_stock": 9,
+      "pro_image": "products/fashion1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 3,
+    "fields": {
+      "pro_id": "2b6f398c-ffbb-4f87-8bbf-ed4bba136d5c",
+      "pro_name": "Denim Jeans",
+      "pro_desc": "Stylish slim-fit denim jeans",
+      "pro_price": 1799.0,
+      "pro_category": "fashion",
+      "pro_stock": 4,
+      "pro_image": "products/fashion2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 4,
+    "fields": {
+      "pro_id": "5e49a5c2-d4d3-45e9-8993-9a5bae8f4c7a",
+      "pro_name": "Bluetooth Speaker",
+      "pro_desc": "Portable wireless speaker with deep bass",
+      "pro_price": 1999.0,
+      "pro_category": "electronics",
+      "pro_stock": 6,
+      "pro_image": "products/electronics1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 5,
+    "fields": {
+      "pro_id": "c9fc4f13-cd85-4335-b4b3-98d075d38f5b",
+      "pro_name": "Smart Watch",
+      "pro_desc": "Fitness smart watch with heart rate tracking",
+      "pro_price": 2999.0,
+      "pro_category": "electronics",
+      "pro_stock": 6,
+      "pro_image": "products/electronics2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 6,
+    "fields": {
+      "pro_id": "2c4283f7-1a6e-4db5-8145-9c43404595a4",
+      "pro_name": "Running Shoes",
+      "pro_desc": "Lightweight running shoes for daily workouts",
+      "pro_price": 2499.0,
+      "pro_category": "footwear",
+      "pro_stock": 1,
+      "pro_image": "products/footwear1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 7,
+    "fields": {
+      "pro_id": "20af1f44-1ab2-49a6-9ee2-15a835511d35",
+      "pro_name": "Casual Sneakers",
+      "pro_desc": "Comfortable sneakers for casual wear",
+      "pro_price": 2199.0,
+      "pro_category": "footwear",
+      "pro_stock": 6,
+      "pro_image": "products/footwear2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 8,
+    "fields": {
+      "pro_id": "018c236d-662f-42aa-9956-96c5298121d2",
+      "pro_name": "Mixer Grinder",
+      "pro_desc": "High-speed mixer grinder for Indian kitchens",
+      "pro_price": 3499.0,
+      "pro_category": "home-kitchen",
+      "pro_stock": 8,
+      "pro_image": "products/home1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 9,
+    "fields": {
+      "pro_id": "16010be6-2f48-484e-9736-65ed10f20269",
+      "pro_name": "Cookware Set",
+      "pro_desc": "Non-stick cookware set for healthy cooking",
+      "pro_price": 2799.0,
+      "pro_category": "home-kitchen",
+      "pro_stock": 10,
+      "pro_image": "products/home2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 10,
+    "fields": {
+      "pro_id": "86b1ae64-5f84-4b4d-8115-f888b4e494bc",
+      "pro_name": "Face Serum",
+      "pro_desc": "Vitamin C serum for glowing skin",
+      "pro_price": 799.0,
+      "pro_category": "beauty",
+      "pro_stock": 6,
+      "pro_image": "products/beauty1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 11,
+    "fields": {
+      "pro_id": "1b7e4bef-ca80-4fd7-9f52-f54d738432e7",
+      "pro_name": "Lipstick Set",
+      "pro_desc": "Long-lasting matte lipstick combo",
+      "pro_price": 599.0,
+      "pro_category": "beauty",
+      "pro_stock": 1,
+      "pro_image": "products/beauty2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 12,
+    "fields": {
+      "pro_id": "6a9e00ba-ed2b-441e-8c28-8afc0ff34261",
+      "pro_name": "Basmati Rice 5kg",
+      "pro_desc": "Premium quality long-grain basmati rice",
+      "pro_price": 699.0,
+      "pro_category": "grocery",
+      "pro_stock": 3,
+      "pro_image": "products/grocery1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 13,
+    "fields": {
+      "pro_id": "518b4b90-a2ff-43d4-bcb4-5e70cb7df17a",
+      "pro_name": "Cooking Oil 1L",
+      "pro_desc": "Refined cooking oil for daily use",
+      "pro_price": 189.0,
+      "pro_category": "grocery",
+      "pro_stock": 1,
+      "pro_image": "products/grocery2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 14,
+    "fields": {
+      "pro_id": "0ef1c20e-3d3c-4eb7-b685-6f095e91d985",
+      "pro_name": "Atomic Habits",
+      "pro_desc": "Bestselling book on habit building",
+      "pro_price": 499.0,
+      "pro_category": "books",
+      "pro_stock": 5,
+      "pro_image": "products/books1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 15,
+    "fields": {
+      "pro_id": "6ae6c6d3-44e2-40fd-8cfc-e18daacb0341",
+      "pro_name": "Rich Dad Poor Dad",
+      "pro_desc": "Personal finance classic bestseller",
+      "pro_price": 399.0,
+      "pro_category": "books",
+      "pro_stock": 10,
+      "pro_image": "products/books2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 16,
+    "fields": {
+      "pro_id": "f0941d51-2bad-45a7-95c7-1b5e34309e59",
+      "pro_name": "Cricket Bat",
+      "pro_desc": "English willow cricket bat for professionals",
+      "pro_price": 1499.0,
+      "pro_category": "sports",
+      "pro_stock": 2,
+      "pro_image": "products/sports1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 17,
+    "fields": {
+      "pro_id": "fc32b90c-9bae-4928-9927-dfd893e3b655",
+      "pro_name": "Football",
+      "pro_desc": "Durable football for training and matches",
+      "pro_price": 999.0,
+      "pro_category": "sports",
+      "pro_stock": 8,
+      "pro_image": "products/sports2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 18,
+    "fields": {
+      "pro_id": "a3834d71-f525-4dc0-bc31-d5a96daf02df",
+      "pro_name": "Toy Car",
+      "pro_desc": "Fun toy car for kids above 3 years",
+      "pro_price": 499.0,
+      "pro_category": "toys-baby",
+      "pro_stock": 3,
+      "pro_image": "products/toys1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 19,
+    "fields": {
+      "pro_id": "e4b04a94-cc66-4b2a-b9d1-717413c68f25",
+      "pro_name": "Baby Blanket",
+      "pro_desc": "Soft and warm baby blanket",
+      "pro_price": 899.0,
+      "pro_category": "toys-baby",
+      "pro_stock": 2,
+      "pro_image": "products/baby1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 20,
+    "fields": {
+      "pro_id": "07ace95a-502f-49a5-82be-6ab7610bc00e",
+      "pro_name": "Car Phone Holder",
+      "pro_desc": "Dashboard phone holder for cars",
+      "pro_price": 399.0,
+      "pro_category": "automotive",
+      "pro_stock": 9,
+      "pro_image": "products/auto1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 21,
+    "fields": {
+      "pro_id": "b50330ca-74a6-4cd5-ade4-5cdfc10f5fe3",
+      "pro_name": "Bike Cover",
+      "pro_desc": "Waterproof bike cover for protection",
+      "pro_price": 899.0,
+      "pro_category": "automotive",
+      "pro_stock": 5,
+      "pro_image": "products/auto2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 22,
+    "fields": {
+      "pro_id": "7b8d27b2-5b48-43d1-8e73-42a4cb9c0a05",
+      "pro_name": "Gold Plated Necklace",
+      "pro_desc": "Elegant gold plated necklace",
+      "pro_price": 1999.0,
+      "pro_category": "jewellery",
+      "pro_stock": 6,
+      "pro_image": "products/jewel1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 23,
+    "fields": {
+      "pro_id": "048305dc-1c9d-4753-8b58-719c07d15113",
+      "pro_name": "Earrings Set",
+      "pro_desc": "Stylish earrings set for women",
+      "pro_price": 999.0,
+      "pro_category": "jewellery",
+      "pro_stock": 3,
+      "pro_image": "products/jewel2.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 24,
+    "fields": {
+      "pro_id": "d3a824a7-6f24-4034-a523-8966af4cbfe2",
+      "pro_name": "Leather Wallet",
+      "pro_desc": "Genuine leather wallet for men",
+      "pro_price": 799.0,
+      "pro_category": "accessories",
+      "pro_stock": 5,
+      "pro_image": "products/access1.png"
+    }
+  },
+  {
+    "model": "products.products",
+    "pk": 25,
+    "fields": {
+      "pro_id": "1fbd5902-8e4e-443b-9172-7e97c068c543",
+      "pro_name": "Sunglasses",
+      "pro_desc": "UV protected stylish sunglasses",
+      "pro_price": 1299.0,
+      "pro_category": "accessories",
+      "pro_stock": 3,
+      "pro_image": "products/access2.png"
+    }
+  }
+]

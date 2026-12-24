@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "sheesho/wsgi.py": {
+      "includeFiles": "media/products/**",
+      "excludeFiles": "db.sqlite3"
+    }
+  }
+}
