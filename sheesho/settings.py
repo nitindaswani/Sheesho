@@ -36,8 +36,9 @@ DEBUG = False
 # DEBUG = True
 
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'sheesho.nitindaswani.is-a.dev']
-CSRF_TRUSTED_ORIGINS = ['https://sheesho.nitindaswani.is-a.dev']
+site_hosts = ['sheesho.nitindaswani.is-a.dev', 'sheesho.vercel.app']
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', *site_hosts]
+CSRF_TRUSTED_ORIGINS = [f'https://{hostname}' for hostname in site_hosts]
 for hostname in (os.getenv('VERCEL_URL'), os.getenv('VERCEL_PROJECT_PRODUCTION_URL')):
     if hostname and hostname not in ALLOWED_HOSTS:
         ALLOWED_HOSTS.append(hostname)
