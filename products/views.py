@@ -98,7 +98,6 @@ def update_product(request, pro_id):
         product.pro_name = request.POST.get('pro_name')
         product.pro_desc = request.POST.get('pro_desc')
         product.pro_price = request.POST.get('pro_price')
-        product.pro_category = request.POST.get('pro_category')
         product.pro_stock = request.POST.get('pro_stock')
         if 'pro_image' in request.FILES:
             product.pro_image = request.FILES.get('pro_image')
